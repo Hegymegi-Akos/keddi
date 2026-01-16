@@ -1,0 +1,6 @@
+@keddicuc_HostAddress = http://localhost:5057
+
+GET {{keddicuc_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
